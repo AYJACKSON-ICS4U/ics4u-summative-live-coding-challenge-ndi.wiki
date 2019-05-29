@@ -11,8 +11,13 @@
 <h2> Media </h2>
 
 <h2> Concepts </h2>
-<h4> Computer Science </h4>
-<h4> Math </h4>
+<dl>
+  <dt>Computer Science</dt>
+  <dd>Recursion itself is a principle of computer science that's uses drawings shown in this challenge </dd>
+
+  <dt>Math</dt>
+  <dd>Does *not* work **very** well. Use HTML <em>tags</em>.</dd>
+</dl>
 
 
 <h2> More Recursion </h2>
