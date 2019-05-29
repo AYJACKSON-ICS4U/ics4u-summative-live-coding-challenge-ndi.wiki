@@ -10,7 +10,7 @@
 
 <p> The goal of this challenge is to ...  </p>
 
-<h2>  </h2>
+<h2> The Challenge </h2>
 
 <h2> media?? </h2>
 
