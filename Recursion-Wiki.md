@@ -4,7 +4,7 @@
 
 <dl>
   <dd><p> This <em>Coding Challenge</em> was adapted from <a href="https://thecodingtrain.com/CodingChallenges/077-recursion.html">Daniel Shiffman's 77th Coding Challenge, Recursion</a>.</p></dd>
-  <dd> The goal of this challenge is to ...  </dd>
+  <dd> The goal of this challenge is to introduce others to the concept of recursion and it's many uses.  </dd>
 </dl>
 
 <h2> The Challenge </h2>
