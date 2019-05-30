@@ -4,7 +4,7 @@
 
 <dl>
   <dd> This <em>Coding Challenge</em> was adapted from <a href="https://thecodingtrain.com/CodingChallenges/077-recursion.html">Daniel Shiffman's 77th Coding Challenge, Recursion</a>.</dd>
-  <dd> The goal of this challenge is to introduce others to the concept of recursion and it's many uses.  </dd>
+  <dd>The goal of this challenge is to introduce others to the concept of recursion and it's many uses.</dd>
 </dl>
 
 <h2> The Challenge </h2>
@@ -13,7 +13,7 @@
 <h2> Concepts </h2>
 <dl>
   <dt>Computer Science</dt>
-  <dd>Recursion itself is a principle of computer science that's uses drawings shown in this challenge </dd>
+  <dd>Recursion itself is a principle of computer science that uses drawings shown in this challenge </dd>
 
   <dt>Math</dt>
   <dd>Does *not* work **very** well. Use HTML <em>tags</em>.</dd>
