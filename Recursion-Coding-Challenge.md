@@ -6,8 +6,9 @@ This Coding Challenge was adapted from [Daniel Shiffman's 77th Coding Challenge,
 
 (here is what recursion looks like)
 
-<div><img src="https://screenshot.codepen.io/57046.bNNPvx.small.7f4a442c-e7e9-4b2e-8275-841e94282f17.png" align="center" ></div>
-
+<p align="center">
+  <img src="https://screenshot.codepen.io/57046.bNNPvx.small.7f4a442c-e7e9-4b2e-8275-841e94282f17.png">
+</p>
 
 ## Media 
 
