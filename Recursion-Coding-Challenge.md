@@ -4,15 +4,15 @@ This Coding Challenge was adapted from [Daniel Shiffman's 77th Coding Challenge,
 ## The Challenge 
 1.first we had to make changes to the base code from Dan Shiftman's. Such as making it object oriented and other changes
 
-(here is what recursion looks like)
 
-<p align="center">
-  <img src="https://screenshot.codepen.io/57046.bNNPvx.small.7f4a442c-e7e9-4b2e-8275-841e94282f17.png">
+<p align="left">
+    text text text 
+  <img src="https://screenshot.codepen.io/57046.bNNPvx.small.7f4a442c-e7e9-4b2e-8275-841e94282f17.png" align=left border=10px>
+
 </p>
 
 ## Media 
 
 ## Concepts
-Computer Science
-Math
+
 ## More Recursion 
