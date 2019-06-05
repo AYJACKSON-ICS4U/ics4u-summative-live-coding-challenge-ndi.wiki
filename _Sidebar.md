@@ -1,9 +1,11 @@
-[Home](https://github.com/AYJACKSON-ICS4U/ics4u-summative-live-coding-challenge-ndi/wiki)
+### Components
 
-[The Challenge](https://github.com/AYJACKSON-ICS4U/ics4u-summative-live-coding-challenge-ndi/wiki/Recursion-Coding-Challenge)
+* [Home](https://github.com/AYJACKSON-ICS4U/ics4u-summative-live-coding-challenge-ndi/wiki)
 
-[Media Connection](https://github.com/AYJACKSON-ICS4U/ics4u-summative-live-coding-challenge-ndi/wiki/Media-Connection)
+* [The Challenge](https://github.com/AYJACKSON-ICS4U/ics4u-summative-live-coding-challenge-ndi/wiki/Recursion-Coding-Challenge)
 
-[Concepts](https://github.com/AYJACKSON-ICS4U/ics4u-summative-live-coding-challenge-ndi/wiki/Concepts)
+* [Media Connection](https://github.com/AYJACKSON-ICS4U/ics4u-summative-live-coding-challenge-ndi/wiki/Media-Connection)
 
-[More Recursion](https://github.com/AYJACKSON-ICS4U/ics4u-summative-live-coding-challenge-ndi/wiki/More-Recursion)
+* [Concepts](https://github.com/AYJACKSON-ICS4U/ics4u-summative-live-coding-challenge-ndi/wiki/Concepts)
+
+* [More Recursion](https://github.com/AYJACKSON-ICS4U/ics4u-summative-live-coding-challenge-ndi/wiki/More-Recursion)
