@@ -1,3 +1,1 @@
-###### Noah is the best
-
-## Noahis great
+[I'm an inline-style link](https://www.google.com)
