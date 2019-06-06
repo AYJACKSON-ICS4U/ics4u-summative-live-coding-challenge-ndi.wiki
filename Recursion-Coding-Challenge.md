@@ -1,6 +1,28 @@
 
-1.first we had to make changes to the base code from Dan Shiftman's. Such as making it object oriented and other changes
+The challenge saw us walking through Dan Shiffman's original challenge while explaining the functionality of each line of code 
 
 ```javascript
-var x = 3;
+function setup() {
+  createCanvas(600, 600);
+}
+
+function draw() {
+  background(0);
+  stroke(255);
+
+  noFill();
+  drawCircle(300, 200, 600);
+  noLoop();
+}
+```
+```javascript
+function drawCircle(x, y, d) {
+  ellipse(x, y, d);
+
+  if (d > 2) {
+    let newD = d * 0.25;
+    drawCircle(x + newD, y, newD);
+    drawCircle(x - newD, y, newD);
+  }
+}
 ```
