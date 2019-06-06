@@ -26,4 +26,8 @@ function draw() {
 JavaScript's draw function was also used and explained along with the uses of functions in general.
 
 ## Audience Submitted Code
-During the presentation, encouraged the audience to make their own creative changes and suggested simple changes such as the color and size of the shape.
+During the presentation, encouraged the audience to make their own creative changes and suggested simple changes such as the color and size of the shape. Here are a few examples of what others did with the base code.
+
+<p align="center">
+<img src= "http://www.geekymomblog.com/wp-content/uploads/2016/01/fractal.png" height="250px">
+</p>
