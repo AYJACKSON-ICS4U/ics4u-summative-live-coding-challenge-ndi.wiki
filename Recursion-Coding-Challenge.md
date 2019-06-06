@@ -1,4 +1,4 @@
-
+## Base Code
 The challenge saw us walking through Dan Shiffman's original challenge while explaining the functionality of each line of code.
 
 ```javascript
@@ -24,3 +24,6 @@ function draw() {
 }
 ```
 JavaScript's draw function was also used and explained along with the uses of functions in general.
+
+## Audience Submitted Code
+During the presentation, encouraged the audience to make their own creative changes and suggested simple changes such as the color and size of the shape.
