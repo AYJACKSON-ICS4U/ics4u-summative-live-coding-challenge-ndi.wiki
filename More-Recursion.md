@@ -1,1 +1,2 @@
 ## Other Things You Can Do
+If you wish to learn more about this coding challenge in particular, check out  [Daniel Shiffman's 77th Coding Challenge, Recursion](https://thecodingtrain.com/CodingChallenges/077-recursion.html).
