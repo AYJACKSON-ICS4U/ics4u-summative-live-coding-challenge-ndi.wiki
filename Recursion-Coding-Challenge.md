@@ -1,20 +1,6 @@
 
-The challenge saw us walking through Dan Shiffman's original challenge while explaining the functionality of each line of code 
+The challenge saw us walking through Dan Shiffman's original challenge while explaining the functionality of each line of code.
 
-```javascript
-function setup() {
-  createCanvas(600, 600);
-}
-
-function draw() {
-  background(0);
-  stroke(255);
-
-  noFill();
-  drawCircle(300, 200, 600);
-  noLoop();
-}
-```
 ```javascript
 function drawCircle(x, y, d) {
   ellipse(x, y, d);
@@ -26,3 +12,15 @@ function drawCircle(x, y, d) {
   }
 }
 ```
+Together with the audience, we walked through a simple recursive function that drew an increasingly smaller circle with each call. We explained the importance of if statements and their role in serving as a base case to stop the function from recurring.
+```javascript
+function draw() {
+  background(0);
+  stroke(255);
+
+  noFill();
+  drawCircle(300, 200, 600);
+  noLoop();
+}
+```
+JavaScript's draw function was also used and explained along with the uses of functions in general.
